@@ -228,7 +228,7 @@ Current version: 0.5.0
 
 `hey` is a personal project built as part of learning Rust, systems programming, and software architecture.
 
-`hey` is officially **complete** for its intended purpose. So there will no longer be any active updates except for occassional bug fixes. See the [final note](docs/final_note.txt) for more details.
+`hey` is officially **complete** for its intended purpose. So there will no longer be any active updates except for occassional bug fixes. See the [final note](docs/final_note.md) for more details.
 
 ## Feedback
 
