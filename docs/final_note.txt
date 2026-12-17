@@ -1,0 +1,3 @@
+I'd like to conclude this project by saying that "hey" was first started as an experiment to learn the basics of Rust but so far I've learned much more than just that. I guess it's time to let go of this project instead of trying to squeeze more out of it. It does not have any users except for me, but it has been an incredible addition to my own set of tools.
+
+I consider this to be my first major project that has reached completion. In the past I have done several projects but non has ever reached a natural end point and have all been dropped at one point. There are also other projects I have worked on and are complete but they are mostly AI generated and I have no particular attachment to them.
